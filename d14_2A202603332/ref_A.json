@@ -1,0 +1,420 @@
+{
+ "meta": {
+  "task": "D14-2A202603332-A"
+ },
+ "frames": {
+  "s01f28": [
+   {
+    "x": 15.0649,
+    "y": 31.912,
+    "z": -1.2394,
+    "length": 4.6183,
+    "width": 1.8127,
+    "height": 1.4885,
+    "yaw": 1.5642,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": 2.9879,
+    "y": 17.0999,
+    "z": -0.8995,
+    "length": 4.4017,
+    "width": 1.8672,
+    "height": 1.4798,
+    "yaw": 4.7231,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": 11.6465,
+    "y": -8.6103,
+    "z": -1.1251,
+    "length": 4.6507,
+    "width": 1.6777,
+    "height": 1.4233,
+    "yaw": 1.5971,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": 11.3666,
+    "y": 17.8332,
+    "z": -0.7576,
+    "length": 4.8448,
+    "width": 1.7962,
+    "height": 1.6201,
+    "yaw": 1.5689,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": -2.9011,
+    "y": 5.9599,
+    "z": -0.8486,
+    "length": 4.5481,
+    "width": 2.0558,
+    "height": 1.3938,
+    "yaw": 4.7026,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": -5.9995,
+    "y": 33.0588,
+    "z": -0.7383,
+    "length": 4.9645,
+    "width": 1.8809,
+    "height": 1.6008,
+    "yaw": 5.7123,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": 0.1626,
+    "y": 38.669,
+    "z": -0.8866,
+    "length": 3.6407,
+    "width": 2.0634,
+    "height": 1.3287,
+    "yaw": 4.8529,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": -2.9175,
+    "y": 43.3566,
+    "z": -0.7584,
+    "length": 3.9607,
+    "width": 1.9413,
+    "height": 1.476,
+    "yaw": 4.7236,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": 11.3766,
+    "y": 7.4348,
+    "z": -1.0071,
+    "length": 4.8342,
+    "width": 1.7264,
+    "height": 1.4968,
+    "yaw": 1.5435,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": 3.8047,
+    "y": -12.0753,
+    "z": -1.0065,
+    "length": 4.6433,
+    "width": 1.779,
+    "height": 1.449,
+    "yaw": 4.6894,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": 11.5737,
+    "y": -1.6857,
+    "z": -0.609,
+    "length": 5.9759,
+    "width": 2.361,
+    "height": 2.1439,
+    "yaw": 1.569,
+    "label": "Truck",
+    "occluded": false
+   },
+   {
+    "x": -9.0276,
+    "y": 4.5821,
+    "z": -0.452,
+    "length": 0.508,
+    "width": 0.6613,
+    "height": 1.7072,
+    "yaw": 1.3737,
+    "label": "Pedestrian",
+    "occluded": false
+   },
+   {
+    "x": -9.6395,
+    "y": 4.9352,
+    "z": -0.4093,
+    "length": 0.6019,
+    "width": 0.4455,
+    "height": 1.6357,
+    "yaw": 1.329,
+    "label": "Pedestrian",
+    "occluded": false
+   }
+  ],
+  "s03f46": [
+   {
+    "x": -3.0088,
+    "y": -13.8274,
+    "z": -0.8887,
+    "length": 4.0535,
+    "width": 1.8538,
+    "height": 1.4844,
+    "yaw": 4.7479,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": -0.3097,
+    "y": -9.1356,
+    "z": -0.9301,
+    "length": 4.3427,
+    "width": 1.7995,
+    "height": 1.5884,
+    "yaw": 4.7003,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": -0.0376,
+    "y": -17.9365,
+    "z": -1.0454,
+    "length": 3.8133,
+    "width": 1.7824,
+    "height": 1.5152,
+    "yaw": 4.7615,
+    "label": "Car",
+    "occluded": true
+   },
+   {
+    "x": 3.2629,
+    "y": 2.9335,
+    "z": -0.9431,
+    "length": 4.4838,
+    "width": 1.8499,
+    "height": 1.4416,
+    "yaw": 4.7223,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": -0.3803,
+    "y": 28.1504,
+    "z": -0.9796,
+    "length": 3.8105,
+    "width": 2.0627,
+    "height": 1.45,
+    "yaw": 4.6536,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": -3.0624,
+    "y": -28.323,
+    "z": -0.9919,
+    "length": 3.6313,
+    "width": 1.4596,
+    "height": 1.3804,
+    "yaw": 1.3804,
+    "label": "Car",
+    "occluded": true
+   },
+   {
+    "x": -8.0193,
+    "y": 8.8121,
+    "z": -0.8854,
+    "length": 1.8147,
+    "width": 0.6838,
+    "height": 1.6801,
+    "yaw": 4.6794,
+    "label": "Cyclist",
+    "occluded": false
+   },
+   {
+    "x": -6.964,
+    "y": -1.2832,
+    "z": -0.9417,
+    "length": 1.6932,
+    "width": 0.8342,
+    "height": 1.6098,
+    "yaw": 4.7683,
+    "label": "Cyclist",
+    "occluded": false
+   },
+   {
+    "x": -3.2094,
+    "y": -21.5714,
+    "z": -0.8098,
+    "length": 3.7985,
+    "width": 1.753,
+    "height": 1.4945,
+    "yaw": 4.7345,
+    "label": "Car",
+    "occluded": true
+   }
+  ],
+  "s04f29": [
+   {
+    "x": -0.4127,
+    "y": -22.5204,
+    "z": -0.9,
+    "length": 3.6062,
+    "width": 1.8354,
+    "height": 1.3762,
+    "yaw": 4.7191,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": 6.7057,
+    "y": -10.6758,
+    "z": -0.8818,
+    "length": 4.4431,
+    "width": 1.8288,
+    "height": 1.4631,
+    "yaw": 1.5766,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": 9.4366,
+    "y": -34.0685,
+    "z": -0.6677,
+    "length": 4.134,
+    "width": 1.8069,
+    "height": 1.5822,
+    "yaw": 1.5582,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": 9.564,
+    "y": 42.8628,
+    "z": -1.0558,
+    "length": 4.5118,
+    "width": 1.809,
+    "height": 1.511,
+    "yaw": 1.5924,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": 6.679,
+    "y": 18.1066,
+    "z": -0.9449,
+    "length": 4.6745,
+    "width": 1.8037,
+    "height": 1.5202,
+    "yaw": 1.6106,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": -3.2202,
+    "y": -41.889,
+    "z": -1.0035,
+    "length": 4.0868,
+    "width": 1.8798,
+    "height": 1.5647,
+    "yaw": 4.6978,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": -6.4475,
+    "y": 37.1111,
+    "z": -0.5452,
+    "length": 4.577,
+    "width": 1.9239,
+    "height": 1.6585,
+    "yaw": 4.6944,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": 6.2756,
+    "y": 41.391,
+    "z": -0.9925,
+    "length": 4.7785,
+    "width": 1.8647,
+    "height": 1.6491,
+    "yaw": 1.5812,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": 9.8503,
+    "y": 26.9036,
+    "z": -0.9579,
+    "length": 3.9254,
+    "width": 1.7055,
+    "height": 1.5127,
+    "yaw": 1.666,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": -5.7477,
+    "y": -16.1801,
+    "z": -0.4803,
+    "length": 4.714,
+    "width": 1.7765,
+    "height": 1.4649,
+    "yaw": 4.7848,
+    "label": "Car",
+    "occluded": true
+   },
+   {
+    "x": -0.6423,
+    "y": 22.9835,
+    "z": -0.6674,
+    "length": 4.0542,
+    "width": 1.8629,
+    "height": 1.5007,
+    "yaw": 4.6232,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": -3.5459,
+    "y": 32.6393,
+    "z": -0.3963,
+    "length": 4.5592,
+    "width": 2.0471,
+    "height": 1.8278,
+    "yaw": 4.696,
+    "label": "Car",
+    "occluded": false
+   },
+   {
+    "x": -4.1509,
+    "y": 9.3388,
+    "z": -0.8001,
+    "length": 2.1102,
+    "width": 0.9658,
+    "height": 1.7248,
+    "yaw": 4.7378,
+    "label": "Cyclist",
+    "occluded": false
+   },
+   {
+    "x": 12.8807,
+    "y": -12.5277,
+    "z": 0.0422,
+    "length": 11.1756,
+    "width": 2.6319,
+    "height": 3.4688,
+    "yaw": 1.5585,
+    "label": "Bus",
+    "occluded": false
+   },
+   {
+    "x": -3.2503,
+    "y": -8.5223,
+    "z": -0.9092,
+    "length": 4.3359,
+    "width": 1.7187,
+    "height": 1.3911,
+    "yaw": 4.7338,
+    "label": "Car",
+    "occluded": false
+   }
+  ]
+ }
+}
